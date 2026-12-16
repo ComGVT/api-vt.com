@@ -60,16 +60,22 @@ listAndMedia:
       * Des services d’hygiène de vie, de diététique ou d’apprentissage du français
       * Une capacité de développement et d’innovation de nouveaux produits et services
 
-    ### **API CHANTIERS est financé par le programme national FSE+ dans le cadre de l’opération suivante**
+    ### API CHANTIERS est financé par le programme national FSE+ dans le cadre de l’opération suivante {style="width:calc(200% + 80px);box-sizing:border-box;margin:30px 0 0;padding:64px 8% 40px;text-align:center;font-size:clamp(20px,2.4vw,30px);line-height:1.35;background:#f0f0f0;box-shadow:0 0 0 100vmax #f0f0f0;clip-path:inset(0 -100vmax)"}
 
 
-    **2026 - ACI API Chantier 02 — Opération n°202601793**
+    #### 2026 - ACI API Chantier 02 — Opération n°202601793 {style="width:calc(200% + 80px);box-sizing:border-box;margin:-1px 0 0;padding:40px 8% 24px;text-align:center;font-size:clamp(18px,1.8vw,22px);line-height:1.4;background:linear-gradient(#34AD65,#34AD65) center bottom/56px 3px no-repeat #fff;border-radius:8px 8px 0 0;box-shadow:0 0 0 100vmax #f0f0f0;clip-path:inset(0 -100vmax)"}
 
 
-    Remise à l’emploi de femmes et d’hommes en difficultés sur les métiers du bâtiment, des entretiens des espaces naturels et de la collecte et de la valorisation des déchets. S’inscrit dans le cadre du Programme national FSE+ Emploi - Inclusion - Jeunesse Compétences au titre de la priorité 1 - 1.h : Favoriser l’inclusion active afin de promouvoir l’égalité des chances, la non-discrimination et la participation active, et améliorer l’employabilité, en particulier pour les groupes défavorisés. Mesure 1.h.91 : Soutien à l’insertion par l’activité économique.
+    ##### Remise à l’emploi de femmes et d’hommes en difficultés sur les métiers du bâtiment, des entretiens des espaces naturels et de la collecte et de la valorisation des déchets. {role="paragraph" style="width:calc(200% + 80px);box-sizing:border-box;margin:-2px 0 0;padding:28px 8% 0;font-size:16px;font-weight:400;line-height:27px;color:#4b5563;background:#fff;box-shadow:0 0 0 100vmax #f0f0f0;clip-path:inset(1px -100vmax 0)"}
 
 
-    Montant sollicité : **49 926,33 €**
+    ##### S’inscrit dans le cadre du Programme national FSE+ Emploi - Inclusion - Jeunesse Compétences au titre de la priorité 1 - 1.h : Favoriser l’inclusion active afin de promouvoir l’égalité des chances, la non-discrimination et la participation active, et améliorer l’employabilité, en particulier pour les groupes défavorisés. {role="paragraph" style="width:calc(200% + 80px);box-sizing:border-box;margin:-2px 0 0;padding:16px 8% 0;font-size:16px;font-weight:400;line-height:27px;color:#4b5563;background:#fff;box-shadow:0 0 0 100vmax #f0f0f0;clip-path:inset(1px -100vmax 0)"}
+
+
+    ##### Mesure 1.h.91 : Soutien à l’insertion par l’activité économique. {role="paragraph" style="width:calc(200% + 80px);box-sizing:border-box;margin:-2px 0 0;padding:16px 8% 0;font-size:16px;font-weight:400;line-height:27px;color:#4b5563;background:#fff;box-shadow:0 0 0 100vmax #f0f0f0;clip-path:inset(1px -100vmax 0)"}
+
+
+    ##### Montant sollicité : **49 926,33 €** {role="paragraph" style="width:calc(200% + 80px);box-sizing:border-box;margin:-2px 0 -16px;padding:28px 8% 40px;text-align:center;font-size:clamp(18px,1.8vw,22px);font-weight:400;line-height:1.4;background:#fff;border-radius:0 0 8px 8px;box-shadow:0 0 0 100vmax #f0f0f0;clip-path:inset(1px -100vmax -64px)"}
 contact:
   description: >-
     Notre service « Accompagnement » se tient à votre disposition pour répondre
